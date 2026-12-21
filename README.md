@@ -5,9 +5,9 @@
 
 Here are some ideas to get you started:
 
-- 🔭 I’m currently working on Analog electronics
+- 🔭 I’m currently working on Automotive electronics
 - 🌱 I’m currently learning git
-- 💬 Ask me about C,Altium Designer
+- 💬 Ask me about Electronics
 - 📫 How to reach me: jiachaolong123@qq.com
 <!-- 👯 I’m looking to collaborate on ...
 - 🤔 I’m looking for help with ...
